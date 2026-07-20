@@ -18,8 +18,7 @@ const smsNumber = process.env.NEXT_PUBLIC_SMS_NUMBER ?? "+13052441691";
 const smsMessage = [
   "Hi Connor,",
   "I'd like a new car!",
-  "Thanks,",
-  "[Person]"
+  "Thanks,\n[Person]"
 ];
 
 export default function AutoDealMiami() {
